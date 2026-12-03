@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "tradeDate": "2026-12-03",
-  "generatedAt": "2026-12-03T07:18:07+08:00",
+  "generatedAt": "2026-12-03T08:43:17+08:00",
   "source": {
-    "mode": "REAL_PARTIAL",
-    "description": "东方财富公开行情生成的部分真实数据；讨论热度、部分量化和竞价字段为公开行情派生估算。",
+    "mode": "REAL_PARTIAL_AUCTION_MISSING",
+    "description": "24:00准备名单已保留，但9:25竞价公开源拉取失败；APK 应显示9:25缺关键数据。",
     "providers": [
       "eastmoney_public_quote"
     ],
@@ -13,6 +13,7 @@
       "9:25竞价字段来自公开行情快照派生，缺失时会标记为关键数据不足",
       "财务量化字段使用公开行情可得字段派生，后续可接入 Tushare 增强"
     ],
+    "auctionFailureReason": "HTTP Error 502: Bad Gateway",
     "calendarProvider": "static_2026",
     "pipelineStage": "auction",
     "cacheStages": [
@@ -2086,7 +2087,7 @@
   },
   "auctionInput": {
     "tradeDate": "2026-12-03",
-    "dataCompleteness": "PARTIAL",
+    "dataCompleteness": "MISSING",
     "marketMood": {
       "advancingCount": 100,
       "decliningCount": 0,
@@ -3952,196 +3953,6 @@
         ]
       }
     ],
-    "auctionByCode": {
-      "300366": {
-        "code": "300366",
-        "gapPct": 20.03,
-        "auctionTurnoverAmount": 748342743,
-        "recentAuctionTurnoverAvg": 1870857,
-        "yesterdayTurnoverAmount": 748342743,
-        "nearOnePriceLimitUp": true,
-        "weakToStrongFailed": false
-      },
-      "688636": {
-        "code": "688636",
-        "gapPct": 20.0,
-        "auctionTurnoverAmount": 686039321,
-        "recentAuctionTurnoverAvg": 1715098,
-        "yesterdayTurnoverAmount": 686039321,
-        "nearOnePriceLimitUp": true,
-        "weakToStrongFailed": false
-      },
-      "300541": {
-        "code": "300541",
-        "gapPct": 20.0,
-        "auctionTurnoverAmount": 621504142,
-        "recentAuctionTurnoverAvg": 1553760,
-        "yesterdayTurnoverAmount": 621504142,
-        "nearOnePriceLimitUp": true,
-        "weakToStrongFailed": false
-      },
-      "688629": {
-        "code": "688629",
-        "gapPct": 15.94,
-        "auctionTurnoverAmount": 6476499222,
-        "recentAuctionTurnoverAvg": 16191248,
-        "yesterdayTurnoverAmount": 6476499222,
-        "nearOnePriceLimitUp": true,
-        "weakToStrongFailed": false
-      },
-      "688023": {
-        "code": "688023",
-        "gapPct": 14.87,
-        "auctionTurnoverAmount": 489499170,
-        "recentAuctionTurnoverAvg": 1223748,
-        "yesterdayTurnoverAmount": 489499170,
-        "nearOnePriceLimitUp": true,
-        "weakToStrongFailed": false
-      },
-      "688456": {
-        "code": "688456",
-        "gapPct": 14.02,
-        "auctionTurnoverAmount": 998457004,
-        "recentAuctionTurnoverAvg": 2496143,
-        "yesterdayTurnoverAmount": 998457004,
-        "nearOnePriceLimitUp": true,
-        "weakToStrongFailed": false
-      },
-      "300166": {
-        "code": "300166",
-        "gapPct": 13.84,
-        "auctionTurnoverAmount": 1600007813,
-        "recentAuctionTurnoverAvg": 4000020,
-        "yesterdayTurnoverAmount": 1600007813,
-        "nearOnePriceLimitUp": true,
-        "weakToStrongFailed": false
-      },
-      "300339": {
-        "code": "300339",
-        "gapPct": 10.7,
-        "auctionTurnoverAmount": 6839661449,
-        "recentAuctionTurnoverAvg": 17099154,
-        "yesterdayTurnoverAmount": 6839661449,
-        "nearOnePriceLimitUp": true,
-        "weakToStrongFailed": false
-      },
-      "300921": {
-        "code": "300921",
-        "gapPct": 20.0,
-        "auctionTurnoverAmount": 143525682,
-        "recentAuctionTurnoverAvg": 358814,
-        "yesterdayTurnoverAmount": 143525682,
-        "nearOnePriceLimitUp": true,
-        "weakToStrongFailed": false
-      },
-      "688030": {
-        "code": "688030",
-        "gapPct": 19.97,
-        "auctionTurnoverAmount": 183865693,
-        "recentAuctionTurnoverAvg": 459664,
-        "yesterdayTurnoverAmount": 183865693,
-        "nearOnePriceLimitUp": true,
-        "weakToStrongFailed": false
-      },
-      "688168": {
-        "code": "688168",
-        "gapPct": 10.93,
-        "auctionTurnoverAmount": 238027191,
-        "recentAuctionTurnoverAvg": 595068,
-        "yesterdayTurnoverAmount": 238027191,
-        "nearOnePriceLimitUp": true,
-        "weakToStrongFailed": false
-      },
-      "002439": {
-        "code": "002439",
-        "gapPct": 10.02,
-        "auctionTurnoverAmount": 1194486354,
-        "recentAuctionTurnoverAvg": 2986216,
-        "yesterdayTurnoverAmount": 1194486354,
-        "nearOnePriceLimitUp": true,
-        "weakToStrongFailed": false
-      },
-      "002212": {
-        "code": "002212",
-        "gapPct": 7.79,
-        "auctionTurnoverAmount": 1137328621,
-        "recentAuctionTurnoverAvg": 2843322,
-        "yesterdayTurnoverAmount": 1137328621,
-        "nearOnePriceLimitUp": false,
-        "weakToStrongFailed": false
-      },
-      "300454": {
-        "code": "300454",
-        "gapPct": 7.34,
-        "auctionTurnoverAmount": 2697797369,
-        "recentAuctionTurnoverAvg": 6744493,
-        "yesterdayTurnoverAmount": 2697797369,
-        "nearOnePriceLimitUp": false,
-        "weakToStrongFailed": false
-      },
-      "300311": {
-        "code": "300311",
-        "gapPct": 5.78,
-        "auctionTurnoverAmount": 345698814,
-        "recentAuctionTurnoverAvg": 864247,
-        "yesterdayTurnoverAmount": 345698814,
-        "nearOnePriceLimitUp": false,
-        "weakToStrongFailed": false
-      },
-      "688158": {
-        "code": "688158",
-        "gapPct": 5.35,
-        "auctionTurnoverAmount": 746051088,
-        "recentAuctionTurnoverAvg": 1865128,
-        "yesterdayTurnoverAmount": 746051088,
-        "nearOnePriceLimitUp": false,
-        "weakToStrongFailed": false
-      },
-      "688292": {
-        "code": "688292",
-        "gapPct": 10.37,
-        "auctionTurnoverAmount": 162577744,
-        "recentAuctionTurnoverAvg": 406444,
-        "yesterdayTurnoverAmount": 162577744,
-        "nearOnePriceLimitUp": true,
-        "weakToStrongFailed": false
-      },
-      "002261": {
-        "code": "002261",
-        "gapPct": 10.0,
-        "auctionTurnoverAmount": 9012209864,
-        "recentAuctionTurnoverAvg": 22530525,
-        "yesterdayTurnoverAmount": 9012209864,
-        "nearOnePriceLimitUp": true,
-        "weakToStrongFailed": false
-      },
-      "300687": {
-        "code": "300687",
-        "gapPct": 8.69,
-        "auctionTurnoverAmount": 829853088,
-        "recentAuctionTurnoverAvg": 2074633,
-        "yesterdayTurnoverAmount": 829853088,
-        "nearOnePriceLimitUp": false,
-        "weakToStrongFailed": false
-      },
-      "301236": {
-        "code": "301236",
-        "gapPct": 7.37,
-        "auctionTurnoverAmount": 3464666688,
-        "recentAuctionTurnoverAvg": 8661667,
-        "yesterdayTurnoverAmount": 3464666688,
-        "nearOnePriceLimitUp": false,
-        "weakToStrongFailed": false
-      },
-      "300598": {
-        "code": "300598",
-        "gapPct": 6.36,
-        "auctionTurnoverAmount": 590550470,
-        "recentAuctionTurnoverAvg": 1476376,
-        "yesterdayTurnoverAmount": 590550470,
-        "nearOnePriceLimitUp": false,
-        "weakToStrongFailed": false
-      }
-    }
+    "auctionByCode": {}
   }
 }
