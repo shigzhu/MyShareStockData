@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "tradeDate": "2026-12-11",
-  "generatedAt": "2026-12-10T18:26:00+08:00",
+  "generatedAt": "2026-12-10T22:26:26+08:00",
   "source": {
     "mode": "REAL_PARTIAL",
     "description": "东方财富公开行情生成的部分真实数据；讨论热度、部分量化和竞价字段为公开行情派生估算。",
@@ -23,6 +23,11 @@
     },
     "sentiment": {
       "generatedAt": "2026-12-10T18:26:00+08:00",
+      "sourceMode": "REAL_PARTIAL",
+      "description": "东方财富公开行情生成的部分真实数据；讨论热度、部分量化和竞价字段为公开行情派生估算。"
+    },
+    "premarket-scan": {
+      "generatedAt": "2026-12-10T22:26:26+08:00",
       "sourceMode": "REAL_PARTIAL",
       "description": "东方财富公开行情生成的部分真实数据；讨论热度、部分量化和竞价字段为公开行情派生估算。"
     }
