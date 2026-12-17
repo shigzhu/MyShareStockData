@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "tradeDate": "2026-12-17",
-  "generatedAt": "2026-12-17T15:42:39+08:00",
+  "generatedAt": "2026-12-17T16:37:06+08:00",
   "source": {
     "mode": "REAL_PARTIAL_AUCTION_PRESERVED",
     "description": "东方财富公开行情已更新24:00准备池；因当前已过9:35，保留既有9:25竞价确认，避免下午行情覆盖竞价判断。",
@@ -1280,7 +1280,7 @@
         "name": "昨日连板_含一字",
         "recentStrengthScore": 39,
         "moneyMakingScore": 48,
-        "turnoverHeatScore": 37,
+        "turnoverHeatScore": 89,
         "continuationScore": 48,
         "stocks": [
           {
